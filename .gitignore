@@ -1,0 +1,28 @@
+# Ignoring Vector DB
+data/vector_db/
+
+# Ignoring Evaluation Criteria
+Evaluation Criteria.docx
+
+# Ignoring Metadata
+metadata.txt
+
+# Ignoring Problem Statement
+Problem Statement.docx
+
+# Ignoring task separation file
+task_separation.txt
+
+# Ignoring virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
