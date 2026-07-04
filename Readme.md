@@ -20,3 +20,8 @@ Expected output:
 ```
 Successfully installed sentence-transformers, faiss-cpu, fastapi, ...
 ```
+
+Expected output:
+```
+Testing Commit : Manan Patel
+```
